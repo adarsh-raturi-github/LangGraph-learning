@@ -1,6 +1,6 @@
 # LangGraph Workflows
 
-This repository contains Jupyter notebooks exploring LangGraph workflows, from a basic installation check to examples involving BMI, batsman data, language models, and UPSC essay writing.
+This repository contains Jupyter notebooks exploring LangGraph workflows, from a basic installation check to conditional workflows and LLM-powered applications.
 
 ## Notebooks
 
@@ -11,6 +11,10 @@ This repository contains Jupyter notebooks exploring LangGraph workflows, from a
 | `2-simple-LLM-workflow.ipynb` | Demonstrates a simple LLM workflow with LangGraph. |
 | `4-batsman-workflow.ipynb` | Demonstrates a batsman-related workflow using a LangGraph state graph. |
 | `5-upsc-essay-workflow.ipynb` | Demonstrates an essay-writing workflow using LangGraph and an LLM. |
+| `6-quadratic-equation-workflow.ipynb` | Calculates a quadratic equation's discriminant and routes to the appropriate root case. |
+| `7-review-reply-workflow.ipynb` | Analyzes review sentiment and generates a response or diagnosis using an LLM. |
+| `8-x-post-generator.ipynb` | Generates, evaluates, and iteratively improves an X post using an LLM. |
+| `9-basic-chatbot.ipynb` | Implements a basic LangGraph chatbot backed by an LLM. |
 
 ## Requirements
 
